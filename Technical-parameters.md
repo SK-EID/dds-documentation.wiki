@@ -1,0 +1,40 @@
+<div id="TOC">
+
+*   [LIVE parameters](#live-parameters)
+*   [DEMO parameters](#demo-parameters)
+*   [Test numbes for automated testing](#accounts)
+
+</div>
+
+# LIVE
+
+## Live Parameters
+
+|  Parameter | Value  |
+|---|---|
+|  Service URL | https://digidocservice.sk.ee |
+
+
+* Access to the service is created on the basis of an IP address. A contract with SK ID Solutions AS needs to be signed for using the service. The price of using the DigiDocService depends on the number of signature and authentication queries per month. [Order now!](https://sk.ee/en/services/validity-confirmation-services/?service/validity_confirmation)  
+* [Contact](https://github.com/SK-EID/dds-documentation/wiki/Contact)
+
+
+
+# DEMO
+
+## DEMO Parameters
+
+|  Parameter | Value  |
+|---|---|
+|  Service URL | https://tsp.demo.sk.ee |
+|  Service URL for MobileSignHash | https://tsp.demo.sk.ee/v2 |
+|  ServiceName parameter | Testimine |
+|  WSDL | https://tsp.demo.sk.ee/dds.wsdl |
+|  WSDL | https://tsp.demo.sk.ee/dds_literal.wsdl |
+|  WSDL | https://tsp.demo.sk.ee/v2/mid.wsdl |
+
+Login buttons. Free to use! [Available here](https://id.ee/?lang=en&id=35768)  
+
+Your can also use your real Mobile-ID when You previously register the real Mobile-ID certificates in the TEST service database at https://demo.sk.ee/MIDCertsReg/
+
+# Test accounts for automated testing
