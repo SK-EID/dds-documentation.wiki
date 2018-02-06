@@ -35,6 +35,6 @@
 
 Login buttons. Free to use! [Available here](https://id.ee/?lang=en&id=35768)  
 
-Your can also use your real Mobile-ID when You previously register the real Mobile-ID certificates in the TEST service database at https://demo.sk.ee/MIDCertsReg/
+Your can also use your real Mobile-ID in DEMO environment when You previously register the real Mobile-ID certificates in the TEST service database at https://demo.sk.ee/MIDCertsReg/
 
 # Test accounts for automated testing
