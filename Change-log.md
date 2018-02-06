@@ -1,0 +1,1 @@
+DigiDocService release notes is available [here](https://www.id.ee/?lang=en&id=36458) 
