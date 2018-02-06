@@ -1,1 +1,3 @@
-TBA
+Your can also use your real Mobile-ID in DEMO environment when You previously register the real Mobile-ID certificates in the TEST service database at https://demo.sk.ee/MIDCertsReg/
+
+The other option is to use phone numbers and personal idenity codes listed below to test applications with Mobile-ID support (authentication or digital signing) - no need for real phone or SIM-card. Use these phone numbers to get different responses from the service, depending on the usage situation. 
