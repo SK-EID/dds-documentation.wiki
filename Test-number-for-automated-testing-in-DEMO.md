@@ -2,6 +2,8 @@ Your can also use your real Mobile-ID in DEMO environment when You previously re
 
 The other option is to use phone numbers and personal idenity codes listed below to test applications with Mobile-ID support (authentication or digital signing) - no need for real phone or SIM-card. Use these phone numbers to get different responses from the service, depending on the usage situation.
 
+Certificates related to EE test-numbers are issued from TEST of ESTEID-SK 2015 certification authority (CA) and LT test-numbers are issued by TEST of EID-SK 2016.
+
 ## Test numbers for automated testing
 |  phoneNumber | National Identity Number | C | Certificate Data | Description | Expected result | 
 |---|---|---|---|---|---|
