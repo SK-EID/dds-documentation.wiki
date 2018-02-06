@@ -1,4 +1,4 @@
-Starting from spring 2018 (March the earliest) SK ID Solutions will be the partner for Lithuanian mobile operators in providing Mobile-ID service. For a limited period there will be two different Mobile-IDs available on the market: current service issued by RC and new Mobile-ID issued by SK. SK is able to support new and old solution in parallel.
+Starting from spring 2018 (March 8th the earliest) SK ID Solutions will be the partner for Lithuanian mobile operators in providing Mobile-ID service. For a limited period there will be two different Mobile-IDs available on the market: current service issued by RC and new Mobile-ID issued by SK. SK is able to support new and old solution in parallel.
 
 * To support new Lithuanian Mobile-ID, all trust service providers (TSP) should use the solution provided by SK.
 * All e-services currently using SK [DigIDocService SOAP API](http://sk-eid.github.io/dds-documentation/#sk-id-solutions-as-digidocservice-specification) should test the compatibility with new solution and new end-user certificate profile. 
