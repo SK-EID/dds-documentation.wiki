@@ -13,7 +13,3 @@ Functionality of the service:
 *Creation of BDOC/ASiC-E files
 *Digital signing of BDOC/ASiC-E with ID-card (and other smartcards)
 *Verification of digitally signed files (DigiDoc/BDOC/ASiC-) and validity of signatures
-
-1. DigiDocService Specification: http://sk-eid.github.io/dds-documentation/#sk-id-solutions-as-digidocservice-specification
-
-2. 
