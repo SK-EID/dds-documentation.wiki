@@ -14,6 +14,7 @@ Functionality of the service:
 *Digital signing of BDOC/ASiC-E with ID-card (and other smartcards)
 *Verification of digitally signed files (DigiDoc/BDOC/ASiC-) and validity of signatures
 
-Supported operators for Mobile-ID
+Supported operators for Mobile-ID:
+
 *Estonian telecom operators: Elisa, Tele2 and Telia
 *Lithuanian telecom operators: Bite, Tele2 and Telia
