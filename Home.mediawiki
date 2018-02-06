@@ -1,0 +1,19 @@
+Welcome to DigiDocService wiki!
+
+DigiDocService is a SOAP-based web service enabling an easy integration with Mobile-ID for the functionality of digital signing, verifying signatures and authentication with other information systems.
+
+The service is usable in different development environments and platforms featuring SOAP 1.0-encoded support.
+
+Functionality of the service:
+
+*Hash signing with Mobile-ID
+*Authentication with Mobile-ID
+*Digital signing of BDOC/ASiC-E with Mobile-ID
+*Verification of certificate's validity (including any smartcard)
+*Creation of BDOC/ASiC-E files
+*Digital signing of BDOC/ASiC-E with ID-card (and other smartcards)
+*Verification of digitally signed files (DigiDoc/BDOC/ASiC-) and validity of signatures
+
+1. DigiDocService Specification: http://sk-eid.github.io/dds-documentation/#sk-id-solutions-as-digidocservice-specification
+
+2. 
