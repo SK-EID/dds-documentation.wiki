@@ -1,0 +1,1 @@
+DigiDocService specification is available [here](http://sk-eid.github.io/dds-documentation/)
