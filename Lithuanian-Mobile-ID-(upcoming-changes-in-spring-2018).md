@@ -44,7 +44,7 @@ Serial Number (S) is certificate holder's personal identity code as specified in
 
 * There is no CRL available for Mobile-ID certificates. To obtain the status info of the certificates you should use Online Certificate Status Protocol (OCSP).
 
-Although for each end-user has generated 2 pair of certificates, the recommendation is always use ECC (Elliptic Curve Cryptography) certificates. There are some known limitations for ECC certificates ie old .DDOC signature format, or .ADOC signature do not support ECC.
+Although for each end-user has generated 2 pair of certificates, the recommendation is always use ECC (Elliptic Curve Cryptography) certificates. There are some known limitations for ECC certificates ie .DDOC signature format and .ADOC signature do not support ECC.
 
 **Support**
 
