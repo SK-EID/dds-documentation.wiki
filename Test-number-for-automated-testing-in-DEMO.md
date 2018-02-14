@@ -8,12 +8,12 @@ The other option is to use phone numbers and personal idenity codes listed below
 SERIALNUMBER = 60001019906<br>
 G = MARY ÄNN<br>
 SN = O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
-O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,60001019906<br>
+CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,60001019906<br>
 * Certificate Data for LT test-numbers (serial number is different for each number)<br>
 SERIALNUMBER = PNOLT-60001019906<br>
 G = MARY ÄNN<br>
 SN = O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
-O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,PNOLT-60001019906<br>
+CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,PNOLT-60001019906<br>
 
 
 * OCSP response is signed with TEST of SK OCSP RESPONDER 2011 certificate. 
