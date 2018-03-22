@@ -30,7 +30,7 @@ One key pair uses RSA 2048 algorithm is in accordance with RFC 4055 and the othe
 
 _C = LT_
 
-_CN = BUTKUS,MINDAUGAS,PNOLT-37101010033_
+_CN = MINDAUGAS,BUTKUS_
 
 _GN = MINDUGAS_
 
