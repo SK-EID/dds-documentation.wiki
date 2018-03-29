@@ -16,7 +16,7 @@ SN = O’CONNEŽ-ŠUSLIK TESTNUMBER<br>
 CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,PNOLT-60001019906<br>
 
 
-* OCSP response is signed with TEST of SK OCSP RESPONDER 2011 certificate. 
+* OCSP response is signed with TEST of SK OCSP RESPONDER 2011 certificate except TEST of EID-SK 2016 is signed with TEST of EID-SK 2016 SK OCSP RESPONDER 2018 certificate
 
 ## Test numbers for automated testing
 |  Phone No | Person's ID | C | Description | Expected result | 
