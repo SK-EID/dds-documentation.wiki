@@ -21,7 +21,7 @@ Mobile-ID provided by SK meets the requirements for qualified electronic signatu
 
 Mobile-ID contains related Qualified Electronic Signature Creation Device (SIM-card) and two pairs of certificates. These certificates facilitate electronic signatures and electronic identification of natural persons. 
 
-The certificates are issued in pairs: each Mobile-ID contains **two pairs of certificates** consisting of the authentication certificate and the qualified electronic signature certificate and their corresponding private keys. Each private key is protected by activation data (PIN code). The PIN1 code is the same for both authentication certificates and PIN 2 code is the same for both signature certificates. 
+The certificates are issued in pairs: each Mobile-ID contains **two pairs of certificates** consisting of the authentication certificate and the qualified electronic signature certificate and their corresponding private keys. Each private key is protected by activation data (PIN code). The PIN1 code is the same for both authentication certificates and PIN 2 code is the same for both signature certificates. PIN1 is 4-digits and PIN2 is 5-digits.
 One key pair uses RSA 2048 algorithm is in accordance with RFC 4055 and the other key pair uses ECC algorithm NIST P-256 created in accordance with RFC 5480.
 
 * Certificates are issued by EID-SK 2016. EID-SK 2016 is issued by Root certificate EE Certification Centre Root CA. Both certificates are available from the SK repository - https://www.sk.ee/en/repository/certs/.
