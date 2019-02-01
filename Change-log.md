@@ -3,6 +3,7 @@ Below you can find descriptions of all the changes and additions that have been 
 In brackets are the references to the SK internal task identifiers related to the change
 
 ## 3.11.7 
+31.01.2019
 * Changed SignatureValue maximum allowed size to 2048 (DDS-2512)
 * Internal improvements in Admin interface (DDS-2488)
 
