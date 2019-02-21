@@ -32,7 +32,7 @@ Also possible to use with live Mobile-ID. In order to do so you need to upload y
 
 ## v. 1.1.0 
 27.03.2015
-* https://github.com/hwcrypto/hwcrypto.js/wiki/ModernAPI[hwcrypto.js] component is used instead of old idCard.js. Now signing with smart card works also Chrome 42 and newer versions.
+* [hwcrypto.js](https://github.com/hwcrypto/hwcrypto.js/wiki/ModernAPI) component is used instead of old idCard.js. Now signing with smart card works also Chrome 42 and newer versions.
 
 ## v. 1.0.0 
 02.12.2014
