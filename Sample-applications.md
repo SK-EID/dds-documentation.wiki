@@ -16,7 +16,7 @@ Also possible to use with live Mobile-ID. In order to do so you need to upload y
 
 ## v. 1.1.5 
 21.02.2019
-* hwcrypto.js library upgraded to the version 0.0.11
+* hwcrypto.js library upgraded to the version 0.0.11 (DDS-2326)
 
 ## v. 1.1.3 
 
