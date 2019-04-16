@@ -23,7 +23,7 @@ CN = O’CONNEŽ-ŠUSLIK TESTNUMBER,MARY ÄNN,PNOLT-60001019906<br>
 |  Phone No | Person's ID | C | Description | Expected result | 
 |---|---|---|---|---|
 | +37200000766<br>+37060000666 | 60001019906<br>50001018865 | EE<br>LT | 2 certificate pairs. ECC prime 256v1 and 2K RSA. For auhentication and signing BDOC ECC prime 256v1 key set is used and for signing DDOC files RSA 2048 key set | OK, async delay 7sec |
-| +37200000566|60001018800 | EE | Certificates with new profile (serialNumber contains PNOEE prefix). <br>Removed O and OU fields from subject. <br>New Mobile-ID certificate profile will be active from 19.06.2019 | OK, async delay 5sec |
+| +37200000566|60001018800 | EE | Certificates with new profile (serialNumber contains PNOEE prefix). <br>Removed O and OU fields from subject. <br>New Mobile-ID certificate profile will be active from 05.06.2019 | OK, async delay 5sec |
 | +37200000366<br>+37060000366| 60001019928<br>50001018821 | EE<br>LT |  Mobile-ID is not activated | errorcode 303|
 | +37200000266<br>+37060000266| 60001019939<br>50001018832 | EE<br>LT |  Mobile-ID user certificates are revoked or suspended | errorcode 302 |
 | +37207110066<br>+37067110066| 60001019947<br>50001018843 | EE<br>LT |  Sending authentication request to phone failed | SENDING_ERROR |
