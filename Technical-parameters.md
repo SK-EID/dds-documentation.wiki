@@ -7,6 +7,8 @@
 
 # LIVE
 
+The DigiDocService service will be shut down in 01.10.2020
+
 ## Live Parameters
 
 |  Parameter | Value  |
@@ -24,6 +26,8 @@
 
 
 # DEMO
+
+DEMO environment might have several restrictions (some methods not allowed) starting from 01.10.2019 due to DigiDocService service shut down in 01.10.2020
 
 ## DEMO Parameters
 
