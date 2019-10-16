@@ -40,7 +40,7 @@ DEMO environment might have several restrictions (some methods not allowed) star
 |  WSDL | https://tsp.demo.sk.ee/dds_literal.wsdl |
 |  WSDL | https://tsp.demo.sk.ee/v2/mid.wsdl |
 
-Login buttons. Free to use! [Available here](https://id.ee/?lang=en&id=35768)  
+Login buttons. Free to use! [Available here](https://www.ria.ee/et/riigi-infosusteem/elektrooniline-identiteet-eid/sumboolika.html)  
 
 You can also use your real Mobile-ID in DEMO environment when You previously register the real Mobile-ID certificates in the TEST service database at https://demo.sk.ee/MIDCertsReg/
 
