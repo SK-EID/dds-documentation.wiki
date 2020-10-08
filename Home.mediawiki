@@ -1,24 +1,3 @@
-Welcome to DigiDocService wiki!
+'''NB! DigiDocService is replaced by Mobile-ID REST API. From October 1, 2020, the service is no longer available for use. Please use new Mobile-ID REST API!'''
 
-'''NB! DigiDocService will be replaced by new Mobile-ID REST API during 2019/2020. From October 1, 2020, the service will no longer be available for use. Please use new Mobile-ID REST API!'''
-
-'''Starting from June 2019 new customers are only allowed to use Mobile-ID REST API and will no longer granted an access to DigiDocService. Mobile-ID REST API specification you can find here: https://github.com/SK-EID/MID/wiki'''
-
-DigiDocService is a SOAP-based web service enabling an easy integration with Mobile-ID for the functionality of digital signing, verifying signatures and authentication with other information systems.
-
-The service is usable in different development environments and platforms featuring SOAP 1.0-encoded support.
-
-Functionality of the service:
-
-*Hash signing with Mobile-ID
-*Authentication with Mobile-ID
-*Digital signing of BDOC/ASiC-E with Mobile-ID
-*Verification of certificate's validity (including any smartcard)
-*Creation of BDOC/ASiC-E files
-*Digital signing of BDOC/ASiC-E with ID-card (and other smartcards)
-*Verification of digitally signed files (DigiDoc/BDOC/ASiC-E) and validity of signatures
-
-Supported operators for Mobile-ID:
-
-*Estonian telecom operators: Elisa, Tele2 and Telia
-*Lithuanian telecom operators: Bite, Tele2 and Telia
+'''Mobile-ID REST API specification`` you can find here: [https://github.com/SK-EID/MID/wiki](https://github.com/SK-EID/MID/wiki)'''
